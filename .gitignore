@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow / Keras artifacts
+*.keras
+*.h5
+*.ckpt
+checkpoint/
+
+# Hyperparameter tuning outputs
+keras_tuner_dir/
+untitled_project/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
